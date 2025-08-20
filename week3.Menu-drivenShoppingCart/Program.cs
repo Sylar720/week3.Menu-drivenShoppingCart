@@ -16,6 +16,7 @@ namespace week3.Menu_drivenShoppingCart
             int numOfRavioli = 0;
             int numOfLime = 0;
             bool shopping = true;
+            int totalItems = 0;
             //display the menu
             Console.WriteLine("Menu:\na. Bread - 5.99\nb. Lemon - 0.99\nc. Root Beer - 4.99\nd. Ravioli - 10.99\ne. Lime - 0.99\nf. Check cart\ng. Done shopping");
             Console.WriteLine("Please select an item by entering the corresponding letter:");
@@ -25,23 +26,28 @@ namespace week3.Menu_drivenShoppingCart
                 switch (Console.ReadLine().ToLower())
                 {
                     case "a":
-                        Console.WriteLine("You have selected Bread. Price: $5.99");
+                        totalItems++;
+                        Console.WriteLine("You have selected Bread. Price: $5.99. Total items: " + totalItems + ".");
                         numOfBread++;
                         break;
                     case "b":
-                        Console.WriteLine("You have selected Lemon. Price: $0.99");
+                        totalItems++;
+                        Console.WriteLine("You have selected Lemon. Price: $0.99 Total items: " + totalItems + ".");
                         numOfLemon++;
                         break;
                     case "c":
-                        Console.WriteLine("You have selected Root Beer. Price: $4.99");
+                        totalItems++;
+                        Console.WriteLine("You have selected Root Beer. Price: $4.99 Total items: " + totalItems + ".");
                         numOfRootBeer++;
                         break;
                     case "d":
-                        Console.WriteLine("You have selected Ravioli. Price: $10.99");
+                        totalItems++;
+                        Console.WriteLine("You have selected Ravioli. Price: $10.99 Total items: " + totalItems + ".");
                         numOfRavioli++;
                         break;
                     case "e":
-                        Console.WriteLine("You have selected Lime. Price: $0.99");
+                        totalItems++;
+                        Console.WriteLine("You have selected Lime. Price: $0.99 Total items: " + totalItems + ".");
                         numOfLime++;
                         break;
                     case "f":
